@@ -1,0 +1,1 @@
+"A simple calculator program in C that performs basic arithmetic operations like addition, subtraction, multiplication, and division. It takes two numbers as input from the user and displays the calculated result."
